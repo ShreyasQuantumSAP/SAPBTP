@@ -1,0 +1,90 @@
+# post data in student
+
+###
+POST http://localhost:4004/odata/v4/reg/student
+Content-Type: application/json
+
+{
+    "fname" : "Ajinkya",
+    "lname": "Raut",
+    "email": "ajinkya@gmail.com",
+    "dob":"2001-01-24"
+}
+###
+POST http://localhost:4004/odata/v4/reg/readFunc
+Content-Type: application/json
+
+{
+        "fname" : "Arjun"
+}
+
+### 
+POST http://localhost:4004/odata/v4/reg/deletestudent
+Content-Type: application/json
+ 
+{
+        "ID"        : "13f20c9c-461b-4ef2-bf57-4fd07e0c13cc",
+        "fname"     : "ABC",
+        "lname"     : "GAT",
+        "email"     :"gsd@gmail.com",
+        "dob"       : "2003-02-20"
+}
+
+###
+DELETE http://localhost:4004/odata/v4/reg/student/4ef3c7dd-ae1d-440a-985b-d8048fdb6688
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/reg/teacher
+Content-Type: application/json
+
+###
+POST http://localhost:4004/odata/v4/reg/teacher
+Content-Type: application/json
+ 
+{
+        "fname"     : "Vanraj",
+        "lname"     : "Singh",
+        "email"     :"vanraj@gmail.com",
+        "dob"       : "1987-08-25",
+        "student"   : {
+                "ID" : "5f0f18f7-4d59-4030-a442-c5c1313359fd"
+        }
+        
+}
+
+###
+DELETE  http://localhost:4004/odata/v4/reg/teacher/c23fd9ac-c2af-413c-8c2d-ffe3762b2dc8
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/reg/admin
+Content-Type: application/json
+
+###
+POST http://localhost:4004/odata/v4/reg/admin
+Content-Type: application/json
+
+{
+   "fname"      : "Ganesh",
+   "lname"      : "Mistry",
+   "dob"        : "1987-09-13",
+   "department" : "Accounts"
+}
+
+###
+GET http://localhost:4004/odata/v4/reg/hod
+Content-Type: application/json
+
+###
+POST http://localhost:4004/odata/v4/reg/hod
+Content-Type: application/json
+
+{
+   "fname"      : "Mukesh",
+   "lname"      : "Shah",
+   "doj"        : "2014-08-09",
+   "admin": {
+        "ID" : "277f02d5-8029-4031-aa82-23bc231293bb"
+   }
+}
